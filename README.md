@@ -4,6 +4,10 @@
 Computer Science student at Monash University & 42 Kuala Lumpur, interested in software engineering, AI, and full-stack development.
 </p>
 
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=hni-natalie&label=Profile%20Views&color=000000&style=for-the-badge&abbreviated=true" alt="profile views" />
+</p>
+
 <h3 align="left">Programming Languages</h3>
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="60" alt="python logo" />
@@ -59,11 +63,6 @@ Computer Science student at Monash University & 42 Kuala Lumpur, interested in s
   <img width="24" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="60" alt="figma logo" />
 </div>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=winniehhy&label=Profile%20views&color=0e75b6&style=flat" alt="winniehhy" />
-</p>
-
 
 <br/>
 
