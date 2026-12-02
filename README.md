@@ -1,11 +1,5 @@
-<h2 align="left">Hi, I'm Natalie! 👋 Welcome to my GitHub profile.</h2>
-
 <p align="left">
-Computer Science student at Monash University & 42 Kuala Lumpur, interested in software engineering, AI, and full-stack development.
-</p>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=hni-natalie&label=Profile%20Views&color=000000&style=for-the-badge&abbreviated=true" alt="profile views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0047AB&width=600&lines=Hi%2C+I'm+Natalie!+%F0%9F%91%8B;CS+Student+%40+Monash+%26+42KL;Full-stack+%7C+AI+%7C+Software+Engineering" alt="Typing SVG" />
 </p>
 
 <h3 align="left">Programming Languages</h3>
@@ -71,3 +65,9 @@ Computer Science student at Monash University & 42 Kuala Lumpur, interested in s
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hni-natalie/hni-natalie/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/hni-natalie/hni-natalie/output/github-snake.svg" />
 </picture>
+
+<br/>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=hni-natalie&label=Profile%20Views&color=000000&style=for-the-badge&abbreviated=true" alt="profile views" />
+</p>
