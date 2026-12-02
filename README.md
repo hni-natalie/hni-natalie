@@ -60,6 +60,14 @@
 
 <br/>
 
+<p align="left">
+  <img src="https://github-profile-trophy.vercel.app/?username=hni-natalie&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="trophies" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hni-natalie&theme=github-compact&hide_border=true" width="100%" alt="activity graph" />
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hni-natalie/hni-natalie/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hni-natalie/hni-natalie/output/github-snake.svg" />
