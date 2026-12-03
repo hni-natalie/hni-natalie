@@ -61,11 +61,7 @@
 <br/>
 
 <p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=hni-natalie&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="trophies" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hni-natalie&theme=github-compact&hide_border=true" width="100%" alt="activity graph" />
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
 </p>
 
 <picture>
