@@ -1,11 +1,5 @@
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0047AB&width=600&lines=Hi%2C+I'm+Natalie!+%F0%9F%91%8B;CS+Student+%40+Monash+%26+42KL;Full-stack+%7C+AI+%7C+Software+Engineering" alt="Typing SVG" />
-</p>
-
-<br/>
-
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0047AB&width=600&lines=Hi%2C+I'm+Natalie!+%F0%9F%91%8B;CS+Student+%40+Monash+%26+42KL;Full-stack+%7C+AI+%7C+Software+Engineering" alt="Typing SVG" />
   <img src="assets/hello.gif" height="60" alt="hello penguin" />
 </p>
 
